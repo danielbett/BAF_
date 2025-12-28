@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumni | Arabuko Forest High School</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> <!-- Added for icons -->
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <img src="ARABUKO HIGH LOGO.jpg" width="50" height="50" onerror="this.src='https://placehold.co/50x50/228b22/ffffff?text=AFHS'">
+                <a href="index.html" class="text-xl md:text-2xl font-bold text-blue-800">Arabuko Forest High School</a>
+            </div>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html" class="text-gray-600 hover:text-blue-600 transition duration-300">Home</a>
+                <a href="about.html" class="text-gray-600 hover:text-blue-600 transition duration-300">About Us</a>
+                <a href="index.html#programs" class="text-gray-600 hover:text-blue-600 transition duration-300">Programs</a>
+                <a href="alumni.html" class="text-blue-600 font-semibold">Alumni</a>
+                <a href="index.html#contact" class="px-4 py-2 bg-blue-800 text-white rounded-lg hover:bg-blue-700 transition duration-300">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-600 hover:text-blue-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2 bg-white border-t">
+            <a href="index.html" class="block py-2 text-gray-600 hover:text-blue-600">Home</a>
+            <a href="about.html" class="block py-2 text-gray-600 hover:text-blue-600">About Us</a>
+            <a href="index.html#programs" class="block py-2 text-gray-600 hover:text-blue-600">Programs</a>
+            <a href="alumni.html" class="block py-2 text-blue-600 font-semibold bg-blue-50 pl-2 rounded">Alumni</a>
+            <a href="index.html#contact" class="block py-2 text-gray-600 hover:text-blue-600">Contact</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <section class="relative bg-blue-900 text-white py-20">
+            <div class="absolute inset-0 bg-black opacity-50"></div>
+            <div class="absolute inset-0 bg-[url('https://placehold.co/1200x400/1e3a8a/ffffff?text=Old+Boys+Network')] bg-cover bg-center mix-blend-overlay"></div>
+            <div class="container mx-auto px-6 relative z-10 text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Welcome Home, Gentlemen</h1>
+                <p class="text-xl md:text-2xl text-blue-100 max-w-2xl mx-auto">Connecting Arabuko Forest High School Old Boys across generations, professions, and borders.</p>
+                <div class="mt-8">
+                    <a href="#register" class="inline-block bg-green-600 text-white font-semibold px-8 py-3 rounded-lg hover:bg-green-700 transition duration-300 shadow-lg">Join the Network</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission / Welcome Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2">
+                        <h2 class="text-3xl font-bold text-gray-800 mb-6">A Legacy of Excellence</h2>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Since our inception in 2010, Arabuko Forest High School has nurtured young minds into responsible citizens and leaders. The Arabuko Old Boys Association seeks to maintain the bonds of brotherhood formed within our classrooms and dormitories.
+                        </p>
+                        <p class="text-gray-600 leading-relaxed">
+                            Whether you were part of the pioneer class or recently graduated, you remain a vital part of our history. This platform is designed to help you reconnect with former classmates, network with fellow professionals, and give back to the institution that shaped your foundation.
+                        </p>
+                    </div>
+                    <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                        <div class="bg-blue-50 p-6 rounded-lg text-center hover:shadow-md transition">
+                            <span class="text-4xl text-blue-600 mb-2 block">🤝</span>
+                            <h3 class="font-bold text-gray-800">Networking</h3>
+                        </div>
+                        <div class="bg-green-50 p-6 rounded-lg text-center hover:shadow-md transition">
+                            <span class="text-4xl text-green-600 mb-2 block">💡</span>
+                            <h3 class="font-bold text-gray-800">Mentorship</h3>
+                        </div>
+                        <div class="bg-orange-50 p-6 rounded-lg text-center hover:shadow-md transition">
+                            <span class="text-4xl text-orange-600 mb-2 block">📅</span>
+                            <h3 class="font-bold text-gray-800">Reunions</h3>
+                        </div>
+                        <div class="bg-purple-50 p-6 rounded-lg text-center hover:shadow-md transition">
+                            <span class="text-4xl text-purple-600 mb-2 block">🚀</span>
+                            <h3 class="font-bold text-gray-800">Projects</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Form -->
+        <section id="register" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-blue-800 py-6 px-8">
+                        <h2 class="text-2xl font-bold text-white text-center">Update Your Alumni Profile</h2>
+                        <p class="text-blue-200 text-center text-sm mt-1">Help us stay in touch and invite you to upcoming events.</p>
+                    </div>
+                    <form class="p-8 space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Personal Details -->
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                                <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Year of Completion</label>
+                                <select class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition">
+                                    <option>Select Year</option>
+                                    <option>2024</option>
+                                    <option>2023</option>
+                                    <option>2022</option>
+                                    <option>2021</option>
+                                    <option>2020</option>
+                                    <option>2019</option>
+                                    <option>2018</option>
+                                    <option>2017</option>
+                                    <option>2016</option>
+                                    <option>2015</option>
+                                    <option>2014</option>
+                                    <option>2013</option>
+                                    <option>2010-2012</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                                <input type="email" placeholder="you@example.com" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" placeholder="+254 7..." class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition">
+                            </div>
+                        </div>
+
+                        <!-- Professional Details -->
+                        <div class="border-t pt-6">
+                            <h3 class="text-lg font-semibold text-gray-800 mb-4">Professional Information</h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Current Occupation / Industry</label>
+                                    <input type="text" placeholder="e.g. Engineering, Medicine, Business" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Current Employer / Institution</label>
+                                    <input type="text" placeholder="Company or University Name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mentorship Checkbox -->
+                        <div class="flex items-start">
+                            <div class="flex items-center h-5">
+                                <input id="mentorship" type="checkbox" class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300 rounded">
+                            </div>
+                            <div class="ml-3 text-sm">
+                                <label for="mentorship" class="font-medium text-gray-700">I am interested in Mentorship Programs</label>
+                                <p class="text-gray-500">Willing to give talks or guide current students in their career paths.</p>
+                            </div>
+                        </div>
+
+                        <div class="text-center pt-4">
+                            <button type="button" onclick="alert('Thank you for registering! We will contact you shortly.')" class="w-full md:w-auto bg-blue-800 text-white font-bold py-3 px-12 rounded-lg hover:bg-blue-900 transition duration-300 shadow-md">
+                                Submit Registration
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events & Giving Back -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <!-- Events -->
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800 mb-6 border-l-4 border-blue-600 pl-4">Upcoming Events</h2>
+                        <div class="space-y-6">
+                            <div class="flex gap-4 bg-gray-50 p-4 rounded-lg border hover:border-blue-300 transition">
+                                <div class="bg-blue-100 text-blue-800 p-3 rounded-lg text-center min-w-[80px]">
+                                    <span class="block text-xl font-bold">DEC</span>
+                                    <span class="block text-3xl font-bold">15</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-900">Annual General Meeting</h3>
+                                    <p class="text-gray-600 text-sm mb-2">School Main Hall • 10:00 AM</p>
+                                    <p class="text-gray-600">Review of the year and election of new alumni officials.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 bg-gray-50 p-4 rounded-lg border hover:border-blue-300 transition">
+                                <div class="bg-green-100 text-green-800 p-3 rounded-lg text-center min-w-[80px]">
+                                    <span class="block text-xl font-bold">JAN</span>
+                                    <span class="block text-3xl font-bold">05</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-900">Career Mentorship Day</h3>
+                                    <p class="text-gray-600 text-sm mb-2">School Compound • 09:00 AM</p>
+                                    <p class="text-gray-600">Old boys visiting to speak to Form 4 candidates about university choices.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Giving Back -->
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800 mb-6 border-l-4 border-green-600 pl-4">Give Back to Arabuko</h2>
+                        <div class="bg-blue-900 rounded-xl p-8 text-white text-center relative overflow-hidden">
+                            <div class="relative z-10">
+                                <h3 class="text-2xl font-bold mb-4">Support Our Scholarship Fund</h3>
+                                <p class="text-blue-100 mb-6">Many of our current students face the same challenges we once overcame. Your contribution can help buy books, uniforms, or pay tuition for a needy student.</p>
+                                <div class="flex flex-col space-y-3">
+                                    <button class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                                        Donate via M-PESA
+                                    </button>
+                                    <button class="bg-transparent border border-white hover:bg-white hover:text-blue-900 text-white font-semibold py-3 px-6 rounded-lg transition duration-300">
+                                        Pledge Equipment / Books
+                                    </button>
+                                </div>
+                            </div>
+                            <!-- Decorative circles -->
+                            <div class="absolute top-0 right-0 -mr-10 -mt-10 w-32 h-32 rounded-full bg-blue-700 opacity-50"></div>
+                            <div class="absolute bottom-0 left-0 -ml-10 -mb-10 w-32 h-32 rounded-full bg-blue-700 opacity-50"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-green-800 text-white py-8 mt-auto">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0 text-center md:text-left">
+                    <h3 class="text-lg font-bold">Arabuko Forest High School</h3>
+                    <p class="text-green-200 text-sm">Excellence, Discipline & Service</p>
+                </div>
+                <div class="flex space-x-6 text-sm">
+                    <a href="index.html" class="hover:text-green-200 transition">Home</a>
+                    <a href="about.html" class="hover:text-green-200 transition">About Us</a>
+                    <a href="alumni.html" class="hover:text-green-200 transition underline">Alumni</a>
+                    <a href="#" class="hover:text-green-200 transition">Contact</a>
+                </div>
+            </div>
+            <div class="border-t border-green-700 mt-6 pt-6 text-center text-sm text-green-200">
+                <p>&copy; 2025 Arabuko Forest High School, Funded by Direct Aid International. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile Menu Toggle
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenuButton && mobileMenu) {
+                mobileMenuButton.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
